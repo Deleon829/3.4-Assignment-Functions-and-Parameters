@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Functions and Parameters Assignment</title>
+  <style>
+  body {
+    background-color: #3b82f6;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+  }
+
+  button {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+</style>
+
+</head>
+<body>
+
+  <h1>Functions & Parameters Assignment</h1>
+
+  <p id="output"></p>
+
+  <button id="Pressme">Press me</button>
+
+  <script>
+    function greetUser(name) {
+      return "Hey, " + name + "!";
+    }
+
+    function addNumbers(num1, num2) {
+      return num1 + num2;
+    }
+
+    const student = {
+      name: "Alyssa",
+      major: "Digital Media",
+      year: "Senior",
+      introduce: function () {
+        return "My name is " + this.name + " and I study " + this.major + ".";
+      }
+    };
+
+    const greeting = greetUser("Professor");
+    const total = addNumbers(2, 9);
+    const intro = student.introduce();
+
+    document.getElementById("output").innerHTML =
+      greeting + "<br>" +
+      "2 + 9 = " + total + "<br>" +
+      intro;
+
+    document.getElementById("Pressme").addEventListener("click", function () {
+      alert("Button clicked! Thats my event :)");
+    });
+  </script>
+
+</body>
+</html>
